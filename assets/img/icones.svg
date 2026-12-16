@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="horloge" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="15"/><path d="M24 9v3M24 36v3M9 24h3M36 24h3M13.4 13.4l2.1 2.1M32.5 32.5l2.1 2.1M13.4 34.6l2.1-2.1M32.5 15.5l2.1-2.1"/><path d="M24 24l-6-7M24 24l9 2"/></symbol>
+  <symbol id="palette" viewBox="0 0 48 48"><path d="M24 6C13 6 5 13.6 5 23c0 8.6 7 14 13 14 3 0 3.6-2.2 3-4-.8-2.4.6-4.6 3.4-4.6H29c7.6 0 14-4 14-10.4C43 10.6 34.6 6 24 6z"/><circle cx="15" cy="20" r="2.6"/><circle cx="22" cy="13" r="2.6"/><circle cx="31" cy="13.6" r="2.6"/><circle cx="36" cy="20.6" r="2.6"/><path d="M30 42l10-14"/></symbol>
+  <symbol id="oeil" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="13"/><path d="M24 5v38M5 24h38M14.8 14.8l18.4 18.4M33.2 14.8L14.8 33.2"/><circle cx="24" cy="24" r="2.6"/></symbol>
+  <symbol id="eventail" viewBox="0 0 48 48"><path d="M4 38a20 20 0 0 1 40 0z"/><path d="M24 38V18M24 38l-11-15M24 38l11-15M24 38L8 30M24 38l16-8"/><path d="M14 38a10 10 0 0 1 20 0"/></symbol>
+  <symbol id="tour" viewBox="0 0 48 48"><path d="M24 3v5M21 8h6M21.5 8L14 44M26.5 8L34 44M17.5 26h13M16 33h16M19.8 17h8.4"/><path d="M14 44c2-6 6-9 10-9s8 3 10 9"/></symbol>
+  <symbol id="moulin" viewBox="0 0 48 48"><path d="M14 44V24l10-8 10 8v20z"/><path d="M24 16L10 4M24 16L38 4M24 16L10 28M24 16l14 12"/><path d="M21 44v-7a3 3 0 0 1 6 0v7"/></symbol>
+  <symbol id="cle" viewBox="0 0 48 48"><circle cx="14" cy="24" r="8"/><circle cx="14" cy="24" r="3"/><path d="M22 24h22M36 24v7M41 24v5"/></symbol>
+  <symbol id="bain" viewBox="0 0 24 24"><path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M6 12V6a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2"/><path d="M12 8c0-1 1-1 1-2M15 8c0-1 1-1 1-2"/></symbol>
+  <symbol id="douche" viewBox="0 0 24 24"><path d="M5 21V8a5 5 0 0 1 10 0"/><path d="M11 10h8l-1.5-3h-5z"/><path d="M13 14v1M16 14v1M19 14v1M13 18v1M16 18v1M19 18v1"/></symbol>
+  <symbol id="surface" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h4M17 21v-4M9 3v4"/></symbol>
+  <symbol id="prec" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="suiv" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="fermer" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h10"/></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="bulle" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z"/></symbol>
+  <symbol id="externe" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="copier" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="2.4"/></symbol>
+  <symbol id="lecture" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></symbol>
+  <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M4 20l1.2-4A8.2 8.2 0 1 1 8.3 19z"/><path d="M9 8.5c-.5 3 3.5 7 6.5 6.5l.6-1.7-2-1-1 .9a6 6 0 0 1-2.2-2.2l.9-1-1-2z" fill="currentColor" stroke="none"/></symbol>
+</svg>
